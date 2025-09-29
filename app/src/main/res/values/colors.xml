@@ -23,7 +23,7 @@
 
     -->
     <!-- ?colorPrimary -->
-    <color name="brand">@color/azure</color>
+    <color name="brand">@color/international</color>
     <!-- ?colorOnPrimary -->
     <color name="brand_inverse">@color/white</color>
     <!-- ?colorAccent -->

@@ -362,7 +362,7 @@ public class AdvancedSettingsActivity extends BaseActivity
         }
     }
 
-    private void showAlphaWalletDirectoryConfirmation()
+private void showAlphaWalletDirectoryConfirmation()
     {
         AWalletAlertDialog cDialog = new AWalletAlertDialog(this);
         cDialog.setIcon(AWalletAlertDialog.SUCCESS);

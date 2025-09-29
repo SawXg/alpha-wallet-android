@@ -1,6 +1,6 @@
 [![Gitpod ready-to-code](https://img.shields.io/badge/Gitpod-ready--to--code-blue?logo=gitpod)](https://gitpod.io/#https://github.com/AlphaWallet/alpha-wallet-android)
 
-# AlphaWallet - Advanced, Open Source Ethereum Mobile Wallet & dApp Browser for Android
+# Smoky Swap - Fiery Orange DeFi Wallet & dApp Browser for Android
 
 [![Lint](https://github.com/AlphaWallet/alpha-wallet-android/actions/workflows/lint.yml/badge.svg?branch=master)](https://github.com/AlphaWallet/alpha-wallet-android/actions/workflows/lint.yml)
 [![Unit test](https://github.com/AlphaWallet/alpha-wallet-android/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/AlphaWallet/alpha-wallet-android/actions/workflows/ci.yml)
@@ -9,18 +9,18 @@
 ![GitHub contributors](https://img.shields.io/github/contributors/AlphaWallet/alpha-wallet-android.svg)
 [![MIT license](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/AlphaWallet/alpha-wallet-android/blob/master/LICENSE)
 
-AlphaWallet is an open source programmable blockchain apps platform. It's compatible with tokenisation framework TokenScript, offering businesses and their users in-depth token interaction, a clean white label user experience and advanced security options. Supports all Ethereum based networks.
+Smoky Swap is a rebranded, Fiery Orange-themed fork focused on seamless token swaps, WalletConnect, and a clean, modern UI. Built on the same open-source foundation and TokenScript-compatible, it supports all EVM networks.
 
-AlphaWallet and TokenScript have been used by tokenisation projects like FIFA and UEFA’s [blockchain tickets](https://apps.apple.com/au/app/shankai/id1492559481), Bartercard’s [Qoin ecommerce ecosystem](https://apps.apple.com/au/app/qoin-wallet/id1483718254), several Automobiles’ [car ownership portal](https://github.com/AlphaWallet/TokenScript-Examples/tree/master/examples/Karma) and many more.
+This fork preserves advanced features from the original while delivering a distinct "Smoky Swap" brand and Fiery Orange gradient visuals.
 
 ⭐ Star us on GitHub — it helps!
 
 [![alphawallet open source wallet android preview](dmz/src/main/resources/static/readme/alphawallet-open-source-ethereum-wallet.jpg)](https://alphawallet.com/)
 <a href='https://play.google.com/store/apps/details?id=io.stormbird.wallet&hl=en&utm_source=github-readme&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1'><img alt='Get AlphaWallet Open Source Wallet on Google Play' src='https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png' height="100"/></a>
 
-## About AlphaWallet - Features
+## About Smoky Swap - Features
 
-Easy to use and secure open source Ethereum wallet for Android and iOS, with native ERC20, ERC721, ERC1155 and ERC875 support. AlphaWallet supports all Ethereum based networks: Ethereum, Gnosis, Ethereum Classic, Binance Smart Chain, Heco, Polygon, Avalanche, Fantom, L2 chains Optimistic, Arbitrum and Linea, and Palm.
+Easy to use and secure open source Ethereum wallet for Android, with native ERC20, ERC721, ERC1155 and ERC875 support. Smoky Swap supports all Ethereum based networks: Ethereum, Gnosis, Ethereum Classic, Binance Smart Chain, Heco, Polygon, Avalanche, Fantom, Optimism, Arbitrum, Linea, and Palm.
 TestChains: Sepolia, Holesky, Goerli, Binance Test, Fuji (Avalanche test), Fantom Test, Polygon Test, Optimistic and Arbitrum Test, Cronos Test and Palm test.
 
 - Beginner Friendly
@@ -30,9 +30,9 @@ TestChains: Sepolia, Holesky, Goerli, Binance Test, Fuji (Avalanche test), Fanto
 - Interact with DeFi, DAO and Games with SmartTokens
 - No hidden fees or tech background needed
 
-### AlphaWallet Is A Token Wallet
+### Smoky Swap Is A Token Wallet
 
-AlphaWallet's focus is to provide an interface to interact with Ethereum Tokens in an intuitive, simple and full featured manner. This is what sets us aside from other open source ethereum wallets.
+Smoky Swap focuses on an intuitive token experience and streamlined swapping, with an updated Fiery Orange theme.
 
 ### Select Use Cases
 
@@ -46,13 +46,13 @@ With TokenScript, you can extend your Token’s capabilities to become "smart" a
 
 “SmartTokens” are traditional fungible and non fungible tokens that are extended with business logic, run natively inside the app and come with signed code to prevent tampering or phishing. It allows you to realise rich functions that Dapps previously struggled to implement. With SmartTokens you can get your token on iOS and Android in real time without the need to build your own ethereum wallet.
 
-AlphaWallet is the “browser” for users to access these SmartTokens. You can get the most out of your use case implementation... without leaving the wallet.
+Smoky Swap is the “browser” for users to access these SmartTokens. You can get the most out of your use case implementation... without leaving the wallet.
 
 Visit [TokenScript Documentation](https://github.com/AlphaWallet/TokenScript) or see [TokenScript Examples](https://github.com/AlphaWallet/TokenScript-Examples) to learn what you can do with it.
 
 ### Philosophy
 
-AlphaWallet is founded by blockchain geeks, business professionals who believe blockchain technology will have a massive impact on the future and change the landscape of technology in general.
+Smoky Swap is founded by blockchain geeks, business professionals who believe blockchain technology will have a massive impact on the future and change the landscape of technology in general.
 
 We are committed to connecting businesses and consumers with the new digital economic infrastructure through tokenisation. Tokenised rights can be traded on the market and integrated across systems, forming a Frictionless Market and allowing limitless integration with the web.
 
@@ -75,7 +75,7 @@ You can also build it from the commandline just like other Android apps. Note th
 
 Find more information in our available [documentation](https://github.com/AlphaWallet/alpha-wallet-android/blob/master/docs/overview.md).
 
-### Add your token to AlphaWallet
+### Add your token to Smoky Swap
 
 If you’d like to include TokenScript and extend your token functionalities, please refer to [TokenScript](https://github.com/AlphaWallet/TokenScript).
 
@@ -90,7 +90,7 @@ You can submit feedback and report bugs as Github issues. Please be sure to incl
 
 ## How to customise the appearance of your wallet fork
 
-If you are forking AlphaWallet, and have a token that you want to be locked visible this can now be done easily. Let's say we want to only show Ethereum Mainnet, and always show the USDC stablecoin.
+If you are forking Smoky Swap, and have a token that you want to be locked visible this can now be done easily. Let's say we want to only show Ethereum Mainnet, and always show the USDC stablecoin.
 
 ```
 class CustomViewSettings
@@ -116,7 +116,7 @@ public abstract class EthereumNetworkBase ...
 {
     private static final String DEFAULT_HOMEPAGE = "https://my-awesome-nfts.com/usdc/";
 ```
-If you are forking AlphaWallet and you have a cool Token, please consider donating a small amount of said Token to `alphawallet.eth` to help fund continuing development of the main repo.
+If you benefit from Smoky Swap, consider supporting upstream open-source projects that made it possible.
 
 ### Request or submit a feature :postbox:
 
@@ -194,4 +194,4 @@ Thank you to all the contributors! You are awesome.
 <!-- prettier-ignore-end -->
 <!-- ALL-CONTRIBUTORS-LIST:END -->
 ## License
-AlphaWallet Android is available under the [MIT license](https://github.com/AlphaWallet/alpha-wallet-android/blob/master/LICENSE). Free for commercial and non-commercial use.
+Smoky Swap Android is available under the [MIT license](https://github.com/AlphaWallet/alpha-wallet-android/blob/master/LICENSE). Free for commercial and non-commercial use.

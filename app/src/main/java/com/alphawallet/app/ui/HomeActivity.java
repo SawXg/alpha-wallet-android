@@ -162,7 +162,7 @@ public class HomeActivity extends BaseNavigationActivity implements View.OnClick
             case ON_CREATE:
                 break;
             case ON_START:
-                Timber.tag("LIFE").d("AlphaWallet into foreground");
+                Timber.tag("LIFE").d("Smoky Swap into foreground");
                 handler.postDelayed(() -> {
                     if (viewModel != null)
                     {
@@ -175,7 +175,7 @@ public class HomeActivity extends BaseNavigationActivity implements View.OnClick
             case ON_PAUSE:
                 break;
             case ON_STOP:
-                Timber.tag("LIFE").d("AlphaWallet into background");
+                Timber.tag("LIFE").d("Smoky Swap into background");
                 if (viewModel != null && !tokenClicked) viewModel.stopTransactionUpdate();
                 if (viewModel != null) viewModel.outOfFocus();
                 isForeground = false;
